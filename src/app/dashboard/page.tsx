@@ -1,10 +1,7 @@
 import { DonationTable } from "./_components/donates";
 import { Stats } from "./_components/analytics";
 
-
-
 export default async function Dashboard() {
-
   return (
     <div className="p-4">
       <section className="flex items-center justify-between mb-4">
@@ -14,7 +11,6 @@ export default async function Dashboard() {
       </section>
 
       <Stats />
-
 
       <h2 className="text-2xl font-semibold mb-2">Últimas doações</h2>
       <DonationTable />
